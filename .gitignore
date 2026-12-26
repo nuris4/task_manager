@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+.venv/
+.env/
+
+# Python cache & build
+__pycahchr__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# VS Code & OS junk
+.vscode/
+.DS_Store
+Thumbs.db
